@@ -46,9 +46,22 @@ a.fw-semibold:hover, p a:hover, .fs-sm a:hover { text-decoration: underline; }
 .brand-logo { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: inherit; }
 .brand-logo img { border-radius: 50%; box-shadow: 0 2px 10px rgba(60,42,18,.18); flex-shrink: 0; object-fit: cover; background: #fff; }
 .brand-words { display: inline-flex; flex-direction: column; line-height: 1.05; }
-.brand-words b { font-family: var(--sr-font-display, "Bricolage Grotesque", serif); font-weight: 700; font-size: 1.12rem; color: var(--sr-ink); letter-spacing: -.01em; }
+.brand-words b { font-family: var(--sr-font-display, "Outfit", sans-serif); font-weight: 700; font-size: 1.12rem; color: var(--sr-ink); letter-spacing: -.01em; }
 .brand-words small { font-size: .6rem; letter-spacing: .2em; color: var(--sr-gold-700, #b7791f); font-weight: 600; margin-top: 3px; }
 /* product imagery */
 .product-card .media img.photo, .gallery-main img.photo { object-fit: cover; filter: none; border-radius: 18px; width: 100%; }
 .product-card .media img.photo { height: 210px; }
 .gallery-main:has(img.photo) { padding: 0; overflow: hidden; } .gallery-main img.photo { max-height: 520px; border-radius: 0; }
+
+/* ── Typography: modern, minimal, soft (light weights) ── */
+html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+body { font-weight: 400; letter-spacing: -0.003em; }
+h1, h2, h3, h4, h5, h6, .display-font, .section-title, .page-hero h1, .hero-copy h1, .stat-pill, .price-tag { font-weight: 500 !important; letter-spacing: -0.02em; }
+h4, h5, h6 { font-weight: 500 !important; }
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6 { font-weight: 400 !important; }
+.lead { font-weight: 300; }
+.fw-bold, .fw-bolder, strong, b, th { font-weight: 600 !important; }
+.fw-semibold, .btn, .form-label, .nav-link, .badge, .accordion-button, .checkout-step { font-weight: 500 !important; }
+.brand-words b { font-weight: 600 !important; }
+.sidebar-link.active, .nav-item-link.active, .nav-pills .nav-link.active { font-weight: 500 !important; }
+.summary-total, .step-circle, .avatar-circle, .code-input, .flavor-chip, .menu-label, .admin-table thead th { font-weight: 600 !important; }
