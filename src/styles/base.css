@@ -65,3 +65,9 @@ h4, h5, h6 { font-weight: 500 !important; }
 .brand-words b { font-weight: 600 !important; }
 .sidebar-link.active, .nav-item-link.active, .nav-pills .nav-link.active { font-weight: 500 !important; }
 .summary-total, .step-circle, .avatar-circle, .code-input, .flavor-chip, .menu-label, .admin-table thead th { font-weight: 600 !important; }
+
+/* Header: keep one tidy row between 992px and 1199px */
+.brand-words, .brand-words b, .brand-words small { white-space: nowrap; }
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  header nav .nav-link, header nav a { padding-left: .55rem !important; padding-right: .55rem !important; font-size: .9rem; }
+}

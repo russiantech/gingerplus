@@ -7,7 +7,7 @@ export function Img({ src, alt = "", className, ratio, fallback = "/images/place
   { src?: string | null; alt?: string; className?: string; ratio?: string; fallback?: string } & Omit<React.ImgHTMLAttributes<HTMLImageElement>, "src">) {
   const [bad, setBad] = useState<string | null>(null);  // remembers WHICH src failed, so a new src (re-upload, gallery switch) is tried afresh
   const s = !src || bad === src ? fallback : assetUrl(src);
-  const img = <img src={s} alt={alt} className={className} loading="lazy" onError={() => setBad(src ?? null)} {...rest} />;
+  const img = <img src={s} alt={alt} className={className} loading="lazy" decoding="async" onError={() => setBad(src ?? null)} {...rest} />;
   return ratio ? <div className="ratio" style={{ ["--bs-aspect-ratio" as string]: ratio }}>{img}</div> : img;
 }
 
@@ -132,10 +132,10 @@ export function SearchInput({ value, onChange, placeholder = "Search…", classN
 export function QtyStepper({ value, onChange, min = 1, max = 10000, size = "md" }: { value: number; onChange: (n: number) => void; min?: number; max?: number; size?: "sm" | "md" }) {
   const clamp = (n: number) => Math.max(min, Math.min(max, Number.isFinite(n) ? n : min));
   return (
-    <div className={`input-group ${size === "sm" ? "input-group-sm" : ""} flex-nowrap`} style={{ width: size === "sm" ? 110 : 132 }}>
-      <button type="button" className="btn btn-outline-secondary" onClick={() => onChange(clamp(value - 1))} aria-label="Decrease"><i className="ri-subtract-line" /></button>
-      <input className="form-control text-center px-1" inputMode="numeric" value={value} onChange={(e) => onChange(clamp(parseInt(e.target.value || "0", 10)))} aria-label="Quantity" />
-      <button type="button" className="btn btn-outline-secondary" onClick={() => onChange(clamp(value + 1))} aria-label="Increase"><i className="ri-add-line" /></button>
+    <div className={`qty-stepper ${size === "sm" ? "qty-sm" : ""}`}>
+      <button type="button" onClick={() => onChange(clamp(value - 1))} disabled={value <= min} aria-label="Decrease"><i className="ri-subtract-line" /></button>
+      <input inputMode="numeric" value={value} onChange={(e) => onChange(clamp(parseInt(e.target.value || "0", 10)))} aria-label="Quantity" />
+      <button type="button" onClick={() => onChange(clamp(value + 1))} disabled={value >= max} aria-label="Increase"><i className="ri-add-line" /></button>
     </div>
   );
 }

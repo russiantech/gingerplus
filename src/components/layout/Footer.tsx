@@ -31,7 +31,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="col-6 col-lg-2"><h6 className="mb-3">Company</h6><ul className="list-unstyled footer-links">
-            <li><Link to="/about-us">About Us</Link></li><li><Link to="/shop">Products</Link></li><li><Link to="/wholesale">Wholesale</Link></li><li><Link to="/recipes">Recipes</Link></li><li><Link to="/contact">Contact</Link></li><li><Link to="/faq">FAQ</Link></li></ul></div>
+            <li><Link to="/about-us">About Us</Link></li><li><Link to="/shop">Products</Link></li><li><Link to="/wholesale">Wholesale</Link></li><li><Link to="/recipes">Recipes</Link></li><li><Link to="/how-to-enjoy">How to Enjoy</Link></li><li><Link to="/contact">Contact</Link></li><li><Link to="/faq">FAQ</Link></li></ul></div>
           <div className="col-6 col-lg-2"><h6 className="mb-3">Help</h6><ul className="list-unstyled footer-links">
             <li><Link to="/track-order">Track Order</Link></li><li><Link to="/pay">Pay Now</Link></li><li><Link to="/find-a-store">Find a Store</Link></li>
             {footer_pages.filter((p) => ["shipping-returns", "privacy-policy", "terms-and-conditions"].includes(p.slug)).map((p) => <li key={p.slug}><Link to={`/${p.slug}`}>{p.title}</Link></li>)}</ul></div>

@@ -1,0 +1,42 @@
+# Southern Rose storefront (gingerplus.ng) — Apache/LiteSpeed on cPanel. Upload the CONTENTS of dist/ to public_html/.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Force HTTPS and the bare domain
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^ https://gingerplus.ng%{REQUEST_URI} [L,R=301]
+  RewriteCond %{HTTP_HOST} ^www\.gingerplus\.ng$ [NC]
+  RewriteRule ^ https://gingerplus.ng%{REQUEST_URI} [L,R=301]
+  # Single-page app: every non-file route serves index.html
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ /index.html [L]
+</IfModule>
+
+# Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript application/json image/svg+xml font/ttf
+</IfModule>
+
+# Caching: hashed build files never change; HTML must always revalidate
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png  "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|woff2|webp|jpg|png|svg)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "index\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+Options -Indexes

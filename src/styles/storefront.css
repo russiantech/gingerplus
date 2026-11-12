@@ -126,3 +126,8 @@
 .recipe-cover { max-height: 380px; object-fit: cover; }
 .thumb-btn img { width: 100%; height: 100%; object-fit: cover; border-radius: 13px; } .thumb-btn:has(img[src$=".webp"]) img { object-fit: contain; }
 .flavor-card img { height: 210px; }
+
+/* CTA band: outline button must stay legible on the dark background */
+.cta-band .btn-outline-dark { --bs-btn-color: #fff; --bs-btn-border-color: rgba(255,255,255,.7); --bs-btn-hover-color: #3a2f22; --bs-btn-hover-bg: #fff; --bs-btn-hover-border-color: #fff; --bs-btn-active-color: #3a2f22; --bs-btn-active-bg: #fff; --bs-btn-active-border-color: #fff; color: #fff; border-color: rgba(255,255,255,.7); }
+.cta-band .btn-outline-dark:hover, .cta-band .btn-outline-dark:focus-visible { color: #3a2f22; background: #fff; }
+.cta-band h3 { color: #fff; font-weight: 500 !important; } .cta-band p { color: rgba(255,255,255,.82); }

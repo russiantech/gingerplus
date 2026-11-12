@@ -16,7 +16,7 @@ cd server && python -m venv .venv && . .venv/bin/activate && pip install -r requ
 cp .env.example .env
 alembic upgrade head          # creates tables; roles, products, content and the admin user are seeded on first start
 uvicorn app.main:app --reload
-pytest                        # 4 end-to-end tests (SQLite + fake Redis)
+pytest                        # 4 end-to-end tests (**SQLite** + fake Redis)
 
 # client
 cd client && npm install && npm run dev      # http://localhost:5173 (proxies /api to :8000)

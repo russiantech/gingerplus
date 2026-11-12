@@ -13,6 +13,7 @@ const Home = p(() => import("@/pages/public/HomePage"));
 const Shop = p(() => import("@/pages/public/ShopPage"));
 const ProductDetail = p(() => import("@/pages/public/ProductDetailPage"));
 const CmsPage = p(() => import("@/pages/public/CmsPage"));
+const HowToEnjoy = p(() => import("@/pages/public/HowToEnjoyPage"));
 const Recipes = p(() => import("@/pages/public/RecipesPage"));
 const RecipeDetail = p(() => import("@/pages/public/RecipeDetailPage"));
 const Blog = p(() => import("@/pages/public/BlogPage"));
@@ -66,6 +67,7 @@ export default function AppRoutes() {
           <Route path="payment/callback" element={<PaymentCallback />} />
           <Route path="track-order" element={<TrackOrder />} />
           <Route path="pay" element={<DirectPayment />} />
+          <Route path="how-to-enjoy" element={<HowToEnjoy />} />
           <Route path="recipes" element={<Recipes />} />
           <Route path="recipes/:slug" element={<RecipeDetail />} />
           <Route path="blog" element={<Blog />} />

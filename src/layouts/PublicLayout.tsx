@@ -22,6 +22,7 @@ const NAV = [
   { to: "/contact", label: "Contact", icon: "ri-chat-smile-3-line", tint: "#dff3f1", ink: "#1f8a80" },
 ];
 const MORE = [
+  { to: "/how-to-enjoy", label: "How to Enjoy", icon: "ri-cup-line", tint: "#fbe3ea", ink: "#b03a60" },
   { to: "/our-ingredients", label: "Ingredients", icon: "ri-plant-line", tint: "#e3f0d8", ink: "#4a7a2c" },
   { to: "/health-benefits", label: "Health Benefits", icon: "ri-heart-pulse-line", tint: "#fbe3ea", ink: "#b03a60" },
   { to: "/bars-mixers", label: "Bars & Mixers", icon: "ri-goblet-line", tint: "#fdf0cf", ink: "#9a6a0a" },
