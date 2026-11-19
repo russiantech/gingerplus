@@ -17,7 +17,7 @@ const WHY = [
   ["ri-seedling-line", "Fresh Nigerian Ginger", "Not extract. Real ginger, crushed daily."],
   ["ri-palette-line", "No Artificial Colours", "Colour comes from turmeric, Dark Forest Honey, and guarana."],
   ["ri-heart-pulse-line", "Three Benefits, One Brand", "Wellness. Soothing. Energy."],
-  ["ri-stack-line", "Two Sizes", "350ml and 125ml."],
+  ["ri-stack-line", "Two Sizes", "350ml and 130ml."],
   ["ri-goblet-line", "Trusted by Bars & Beer Lovers", "A favourite mixer for cocktails."],
 ];
 
@@ -41,7 +41,7 @@ export default function HomePage() {
             <span className="tag">{f.name}</span>
             <h3 className="display-font h3 mt-3 mb-2">Ginger Plus<br />with {f.name}</h3><p className="text-muted" style={{ minHeight: 110, fontSize: ".9rem", maxWidth: "64%" }}>{f.text}</p>
             <div className="d-flex flex-wrap gap-2 pb-2" style={{ maxWidth: "62%" }}>
-              <Link to={shopLink(f.key, "350ml")} className="btn btn-dark btn-sm">Shop 350ml</Link><Link to={shopLink(f.key, "125ml")} className="btn btn-light btn-sm">Shop 125ml</Link></div>
+              <Link to={shopLink(f.key, "350ml")} className="btn btn-dark btn-sm">Shop 350ml</Link><Link to={shopLink(f.key, "130ml")} className="btn btn-light btn-sm">Shop 130ml</Link></div>
             <img src={`/images/products/${f.key}.webp`} alt={`Ginger Plus with ${f.name}`} loading="lazy" /></div></div>))}</div>
       </div></section>
 
@@ -49,7 +49,7 @@ export default function HomePage() {
         <div className="text-center mb-5"><div className="section-eyebrow">Bold Ginger. Perfect Plus.</div><h2 className="section-title display-font">Now in Two Sizes</h2></div>
         <div className="row g-4 justify-content-center">
           <div className="col-md-5"><div className="size-card text-center"><img src="/images/products/honey.webp" height={190} alt="" className="mb-3" /><div className="stat-pill">350ml</div><p className="fw-semibold mb-1">Packed 24</p><p className="text-muted mb-3">Perfect for sharing, retail, and bars.</p><Link to="/shop" className="btn btn-primary btn-pill px-4">Shop 350ml</Link></div></div>
-          <div className="col-md-5"><div className="size-card text-center"><img src="/images/products/honey.webp" height={130} alt="" className="mb-3" /><div className="stat-pill">125ml</div><p className="fw-semibold mb-1">Packed 20</p><p className="text-muted mb-3">Perfect for shots, events, and on-the-go.</p><Link to="/shop" className="btn btn-primary btn-pill px-4">Shop 125ml</Link></div></div>
+          <div className="col-md-5"><div className="size-card text-center"><img src="/images/products/honey.webp" height={130} alt="" className="mb-3" /><div className="stat-pill">130ml</div><p className="fw-semibold mb-1">Packed 20</p><p className="text-muted mb-3">Perfect for shots, events, and on-the-go.</p><Link to="/shop" className="btn btn-primary btn-pill px-4">Shop 130ml</Link></div></div>
         </div>
       </div></section>
 
@@ -59,7 +59,7 @@ export default function HomePage() {
       </div></section>
 
       <section className="container"><div className="cta-band d-md-flex align-items-center justify-content-between gap-4">
-        <div><h3 className="display-font fw-bold">Buying for your bar, store, or event?</h3><p className="mb-0">We supply 350ml packs of 24 and 125ml packs of 20 at wholesale prices.</p></div>
+        <div><h3 className="display-font fw-bold">Buying for your bar, store, or event?</h3><p className="mb-0">We supply 350ml packs of 24 and 130ml packs of 20 at wholesale prices.</p></div>
         <Link to="/wholesale" className="btn btn-dark btn-lg btn-pill px-4 mt-3 mt-md-0 flex-shrink-0">Request Wholesale Price List</Link></div></section>
 
       <section className="section"><div className="container">
