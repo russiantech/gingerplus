@@ -58,7 +58,7 @@ export default function ProductDetailPage() {
           <a href={wa} target="_blank" rel="noreferrer" className="btn btn-outline-primary w-100 mb-3"><i className="ri-whatsapp-line me-2" />Buy Wholesale on WhatsApp</a>
           {wholesale && <div className="alert alert-warning fs-sm"><i className="ri-information-line me-1" />{packs}+ packs counts as a wholesale order — you can still pay online, or complete it on WhatsApp.</div>}
           <div className="bg-cream rounded-xl p-3 fs-sm"><div className="fw-semibold mb-1">Order options</div>Single bottle (sample on request) · 12-pack · 24-pack (standard) · Wholesale (20+ packs). Pay online for orders under {settings.commerce.online_payment_max_packs} packs.
-            <div className="mt-2 text-muted"><i className="ri-truck-line me-1" />Nationwide delivery 2–5 working days. Mix 350ml and 125ml in one order.</div></div>
+            <div className="mt-2 text-muted"><i className="ri-truck-line me-1" />Nationwide delivery 2–5 working days. Mix 350ml and 130ml in one order.</div></div>
         </div>
       </div>
       <div className="row g-4 mt-4">

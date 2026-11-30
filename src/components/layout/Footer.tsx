@@ -41,6 +41,7 @@ export default function Footer() {
             <ul className="list-unstyled small mb-0">
               <li className="mb-1"><i className="ri-whatsapp-line text-gold me-2" /><a href={waLink(c.whatsapp_numbers?.[0] ?? "")} target="_blank" rel="noreferrer">WhatsApp: {(c.whatsapp_numbers ?? []).join(" · ")}</a></li>
               <li className="mb-1"><i className="ri-mail-line text-gold me-2" /><a href={`mailto:${c.email}`}>{c.email}</a></li>
+              {c.support_email && <li className="mb-1"><i className="ri-customer-service-2-line text-gold me-2" /><a href={`mailto:${c.support_email}`}>{c.support_email}</a></li>}
               <li><i className="ri-map-pin-line text-gold me-2" />{c.address}</li></ul></div>
         </div>
       </div>

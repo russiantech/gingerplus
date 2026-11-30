@@ -5,8 +5,19 @@ import { useSite } from "@/contexts/SiteContext";
 import "@/styles/storefront.css";
 
 const INTERVAL = 5500;
+const FLAVORS = [
+  { key: "turmeric", name: "Turmeric", benefit: "Wellness & recovery", img: "/images/products/turmeric.webp" },
+  { key: "honey", name: "Honey", benefit: "Soothing & smooth", img: "/images/products/honey.webp" },
+  { key: "guarana", name: "Guarana", benefit: "Clean energy & focus", img: "/images/products/guarana.webp" },
+];
+/** The flavour a slide talks about (from its copy), otherwise the flavour matching its position — so the floating cards change with every slide. */
+const flavorOf = (x: { eyebrow?: string | null; title?: string | null; subtitle?: string | null }, k: number) => {
+  const t = `${x.eyebrow ?? ""} ${x.title ?? ""} ${x.subtitle ?? ""}`.toLowerCase();
+  const hit = t.includes("honey") && !t.includes("turmeric") ? "honey" : t.includes("guarana") && !t.includes("turmeric") ? "guarana" : t.includes("turmeric") && !t.includes("honey") ? "turmeric" : null;
+  return FLAVORS.find((f) => f.key === hit) ?? FLAVORS[k % FLAVORS.length];
+};
 const FALLBACK = [
-  { id: "f1", eyebrow: "Pursuing wellbeing", title: "Recharge Your Body with Three Powerful Varieties", subtitle: "Made with fresh Nigerian ginger, natural ingredients, and no artificial colours. Available in Turmeric, Honey, and Guarana. Choose 350ml (packed 24) or 125ml (packed 20).", primary_label: "Shop Now", primary_url: "/shop", secondary_label: "Wholesale Enquiry", secondary_url: "/wholesale", image_url: null as string | null, accent_color: "#E8A317" },
+  { id: "f1", eyebrow: "Pursuing wellbeing", title: "Recharge Your Body with Three Powerful Varieties", subtitle: "Made with fresh Nigerian ginger, natural ingredients, and no artificial colours. Available in Turmeric, Honey, and Guarana. Choose 350ml (packed 24) or 130ml (packed 20).", primary_label: "Shop Now", primary_url: "/shop", secondary_label: "Wholesale Enquiry", secondary_url: "/wholesale", image_url: null as string | null, accent_color: "#E8A317" },
   { id: "f2", eyebrow: "Ginger Plus with Honey", title: "Smooth, soothing, made with Dark Forest Honey", subtitle: "Calms the throat and lifts your mood — hot or cold. A touch of garlic adds depth and immune support.", primary_label: "Shop Honey", primary_url: "/shop", secondary_label: "Our Ingredients", secondary_url: "/our-ingredients", image_url: null, accent_color: "#B7791F" },
   { id: "f3", eyebrow: "Ginger Plus with Guarana", title: "Clean energy. Bold ginger.", subtitle: "Focus and stamina in every bottle — natural caffeine from guarana, powered by fresh Nigerian ginger.", primary_label: "Shop Guarana", primary_url: "/shop", secondary_label: "Bars & Mixers", secondary_url: "/bars-mixers", image_url: null, accent_color: "#5B8C3A" },
 ];
@@ -37,6 +48,7 @@ export default function HeroSlider() {
   const goTo = (k: number) => { setI(k); setTick((t) => t + 1); };
   const resume = () => { setPaused(false); setTick((t) => t + 1); };
   const s = slides[idx];
+  const fl = flavorOf(s, idx);
   const next = slides[(idx + 1) % n];
   const art = (x: typeof s, k: number) => x.image_url || `/images/hero/slide-${(k % 3) + 1}.webp`;
 
@@ -63,8 +75,8 @@ export default function HeroSlider() {
         <div className="hero-visual" key={`v-${s.id}`}>
           <span className="hero-blob" />
           <Img src={art(s, idx)} alt="" className="hero-art" fallback="/images/hero/slide-1.webp" loading="eager" />
-          <span className="float-card a"><span className="soft-icon" style={{ width: 38, height: 38, fontSize: "1.1rem", borderRadius: 13 }}><i className="ri-goblet-line" /></span><span>350ml<b>Packed 24</b></span></span>
-          <span className="float-card b"><span className="soft-icon" style={{ width: 38, height: 38, fontSize: "1.1rem", borderRadius: 13 }}><i className="ri-flashlight-line" /></span><span>125ml<b>Packed 20</b></span></span>
+          <span className="float-card a" key={`fa-${s.id}-${fl.key}`}><span className="float-thumb"><img src={fl.img} alt="" loading="lazy" decoding="async" /></span><span>{fl.name}<b>{fl.benefit}</b></span></span>
+          <span className="float-card b" key={`fb-${s.id}-${fl.key}`}><span className="float-thumb"><img src={fl.img} alt="" loading="lazy" decoding="async" /></span><span>350ml · 130ml<b>Packed 24 · Packed 20</b></span></span>
         </div>
         {n > 1 && <>
           <div className="hero-controls">

@@ -14,11 +14,11 @@ const FLAVORS = [
   { key: "guarana", name: "Guarana", color: "#4A7A2C", text: "Clean energy from Amazonian guarana, powered by Nigerian ginger. Focus and stamina in every bottle." },
 ];
 const WHY = [
-  ["ri-seedling-line", "Fresh Nigerian Ginger", "Not extract. Real ginger, crushed daily."],
-  ["ri-palette-line", "No Artificial Colours", "Colour comes from turmeric, Dark Forest Honey, and guarana."],
-  ["ri-heart-pulse-line", "Three Benefits, One Brand", "Wellness. Soothing. Energy."],
-  ["ri-stack-line", "Two Sizes", "350ml and 130ml."],
-  ["ri-goblet-line", "Trusted by Bars & Beer Lovers", "A favourite mixer for cocktails."],
+  ["/images/icons/juice.webp", "Fresh Nigerian Ginger", "Not extract. Real ginger, crushed daily."],
+  ["/images/icons/pair.webp", "No Artificial Colours", "Colour comes from turmeric, Dark Forest Honey, and guarana."],
+  ["/images/icons/trio.webp", "Three Benefits, One Brand", "Wellness. Soothing. Energy."],
+  ["/images/icons/sizes.webp", "Two Sizes", "350ml and 130ml."],
+  ["/images/icons/hand.webp", "Trusted by Bars & Beer Lovers", "A favourite mixer for cocktails."],
 ];
 
 export default function HomePage() {
@@ -55,7 +55,7 @@ export default function HomePage() {
 
       <section className="section"><div className="container">
         <div className="text-center mb-5"><div className="section-eyebrow">Real Ingredients. Real Benefits.</div><h2 className="section-title display-font">Why Southern Rose?</h2></div>
-        <div className="row g-4 justify-content-center">{WHY.map(([icon, t, d]) => <div key={t} className="col-sm-6 col-lg-4 col-xl"><div className="feature-card text-center"><span className="feature-icon"><i className={icon} /></span><h6 className="fw-bold">{t}</h6><p className="text-muted fs-sm mb-0">{d}</p></div></div>)}</div>
+        <div className="row g-4 justify-content-center">{WHY.map(([img, t, d]) => <div key={t} className="col-sm-6 col-lg-4 col-xl"><div className="feature-card text-center"><span className="feature-photo"><img src={img} alt={t} loading="lazy" decoding="async" width={96} height={96} /></span><h6 className="fw-bold">{t}</h6><p className="text-muted fs-sm mb-0">{d}</p></div></div>)}</div>
       </div></section>
 
       <section className="container"><div className="cta-band d-md-flex align-items-center justify-content-between gap-4">

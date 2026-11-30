@@ -12,6 +12,7 @@ export default function ContactPage() {
     ["ri-whatsapp-line", "WhatsApp (Fastest)", c.whatsapp_numbers.join(" · "), waLink(c.whatsapp_numbers?.[0] ?? "", "Hello Southern Rose")],
     ["ri-phone-line", "Phone", `${c.phone} · ${c.phone_hours}`, `tel:${c.phone}`],
     ["ri-mail-line", "Email", c.email, `mailto:${c.email}`],
+    ...(c.support_email ? [["ri-customer-service-2-line", "Support (orders & complaints)", c.support_email, `mailto:${c.support_email}`]] : []),
     ["ri-map-pin-line", "Visit Us", c.address, c.maps_url],
   ];
   return (

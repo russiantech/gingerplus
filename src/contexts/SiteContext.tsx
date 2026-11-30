@@ -4,7 +4,7 @@ import type { Bootstrap, SiteSettings } from "@/types";
 
 const FALLBACK: SiteSettings = {
   brand: { name: "Southern Rose", product_line: "Ginger Plus", slogan: "Pursuing wellbeing", taglines: ["Bold Ginger. Perfect Plus."] },
-  contact: { email: "southernrose.enueshike@gmail.com", press_email: "", phone: "+2349035483698", phone_hours: "Mon–Fri, 8am–6pm", whatsapp_numbers: ["+2348027724193"], address: "29, Losoro Dr. Fish, Lakowe School Gate, Ibeju Lekki, Lagos", maps_url: "#" },
+  contact: { email: "info@gingerplus.ng", support_email: "support@gingerplus.ng", press_email: "info@gingerplus.ng", phone: "+2349035483698", phone_hours: "Mon–Fri, 8am–6pm", whatsapp_numbers: ["+2348027724193"], address: "29, Losoro Dr. Fish, Lakowe School Gate, Ibeju Lekki, Lagos", maps_url: "#" },
   social: { instagram: "#", facebook: "#", tiktok: "#", handle: "@gingerplus_biorefinery" },
   commerce: { online_payment_max_packs: 5, allow_online_wholesale: true, wholesale_min_packs: 20, auto_suggest_store: false, default_delivery_fee: 3500, free_delivery_over: null, currency: "NGN" },
   announcement: { enabled: false, text: "" },

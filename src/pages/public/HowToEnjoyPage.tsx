@@ -19,7 +19,7 @@ export default function HowToEnjoyPage() {
           <p className="enjoy-eyebrow">Southern Rose &nbsp;·&nbsp; Ginger Plus</p>
           <h1>How to enjoy<br />Ginger Plus</h1>
           <p className="enjoy-tag">Bold Ginger. Honey Sweet.<br />However You Like It.</p>
-          <p className="enjoy-lead">Southern Rose Ginger Plus is delicious straight from the bottle, but it is also a versatile companion for warm drinks, cocktails and everyday rituals. Here are all the ways to enjoy it, including a simple cocoa twist you can add at home.</p>
+          <p className="enjoy-lead">Southern Rose Ginger Plus is delicious straight from the bottle, but it is also a versatile companion for warm drinks, mocktails and everyday rituals. Here are all the ways to enjoy it, including a simple cocoa twist you can add at home.</p>
           <div className="d-flex gap-2 flex-wrap mt-4">
             <Link to="/shop" className="btn btn-primary btn-pill px-4">Shop Ginger Plus</Link>
             <Link to="/recipes" className="btn btn-outline-secondary btn-pill px-4">More recipes</Link>

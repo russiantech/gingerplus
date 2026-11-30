@@ -131,3 +131,11 @@
 .cta-band .btn-outline-dark { --bs-btn-color: #fff; --bs-btn-border-color: rgba(255,255,255,.7); --bs-btn-hover-color: #3a2f22; --bs-btn-hover-bg: #fff; --bs-btn-hover-border-color: #fff; --bs-btn-active-color: #3a2f22; --bs-btn-active-bg: #fff; --bs-btn-active-border-color: #fff; color: #fff; border-color: rgba(255,255,255,.7); }
 .cta-band .btn-outline-dark:hover, .cta-band .btn-outline-dark:focus-visible { color: #3a2f22; background: #fff; }
 .cta-band h3 { color: #fff; font-weight: 500 !important; } .cta-band p { color: rgba(255,255,255,.82); }
+
+/* Real-photo icons (replace outline icon glyphs with photography people recognise) */
+.feature-photo { display: block; width: 96px; height: 96px; border-radius: 50%; overflow: hidden; margin-bottom: 1rem; background: var(--sr-gold-100); box-shadow: 0 0 0 4px var(--sr-surface, #fff), 0 0 0 5px rgba(183,121,31,.28), 0 8px 18px rgba(80,55,20,.14); }
+.feature-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.feature-card:hover .feature-photo img { transform: scale(1.08); }
+.text-center .feature-photo { margin-left: auto; margin-right: auto; }
+.float-thumb { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; background: var(--sr-gold-100); display: inline-flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+.float-thumb img { height: 120%; width: auto; object-fit: contain; margin-bottom: -4px; }

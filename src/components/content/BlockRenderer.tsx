@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { PageLoader } from "@/components/common";
+import { Img, PageLoader } from "@/components/common";
 import { Money } from "@/components/common";
 import { useAsync } from "@/hooks";
 import { shopService } from "@/services/shop";
@@ -7,7 +7,7 @@ import type { CmsBlock } from "@/types";
 import "@/styles/storefront.css";
 import { ContactForm, DistributorForm, NewsletterForm, WholesaleQuoteForm } from "./forms";
 
-interface Item { icon?: string; title?: string; text?: string; link?: string; meta?: { label: string; value: string }[] }
+interface Item { image?: string; icon?: string; title?: string; text?: string; link?: string; meta?: { label: string; value: string }[] }
 interface Btn { label: string; url: string; variant?: string }
 const str = (v: unknown) => (typeof v === "string" ? v : "");
 const arr = <T,>(v: unknown): T[] => (Array.isArray(v) ? (v as T[]) : []);
@@ -43,7 +43,7 @@ export function Block({ b }: { b: CmsBlock }) {
       const span = cols >= 4 ? "col-sm-6 col-lg-3" : cols === 2 ? "col-md-6" : "col-md-6 col-lg-4";
       return <div><Heading b={b} /><div className="row g-4">{items.map((it, i) => {
         const body = (<div className="feature-card">
-          {it.icon && <span className="feature-icon"><i className={it.icon} /></span>}
+          {it.image ? <span className="feature-photo"><Img src={it.image} alt={it.title ?? ""} loading="lazy" decoding="async" /></span> : it.icon && <span className="feature-icon"><i className={it.icon} /></span>}
           <h5 className="fw-bold">{it.title}</h5>{it.text && <p className="text-muted mb-2">{it.text}</p>}
           {arr<{ label: string; value: string }>(it.meta).map((m) => <div key={m.label} className="fs-sm mt-2"><span className="fw-semibold text-brown">{m.label}: </span><span className="text-muted">{m.value}</span></div>)}
           {it.link && it.link !== "#" && <span className="d-inline-block mt-3 fw-semibold text-brown">Learn more <i className="ri-arrow-right-line" /></span>}</div>);

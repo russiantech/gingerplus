@@ -56,7 +56,7 @@ export interface Paginated<T> { items: T[]; total: number; page: number; page_si
 // ---- hand-typed shapes for untyped (dict) endpoints ----
 export interface SiteSettings {
   brand: { name: string; product_line: string; slogan: string; taglines: string[] };
-  contact: { email: string; press_email: string; phone: string; phone_hours: string; whatsapp_numbers: string[]; address: string; maps_url: string };
+  contact: { email: string; support_email?: string; press_email: string; phone: string; phone_hours: string; whatsapp_numbers: string[]; address: string; maps_url: string };
   social: { instagram: string; facebook: string; tiktok: string; handle: string };
   commerce: { online_payment_max_packs: number; allow_online_wholesale: boolean; wholesale_min_packs: number; auto_suggest_store: boolean; default_delivery_fee: number; free_delivery_over: number | null; currency: string; bank_details?: string };
   announcement: { enabled: boolean; text: string };

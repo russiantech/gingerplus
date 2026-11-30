@@ -21,7 +21,7 @@ const Success = ({ text, onReset }: { text: string; onReset: () => void }) => (
 const SubmitBtn = ({ busy, children }: { busy: boolean; children: ReactNode }) => <button className="btn btn-primary btn-lg px-4" disabled={busy}>{busy && <Spinner size="sm" className="me-2" />}{children}</button>;
 const Err = ({ m }: { m: string | null }) => (m ? <div className="alert alert-danger py-2 fs-sm">{m}</div> : null);
 
-const PRODUCTS_OF_INTEREST = ["Turmeric 350ml", "Honey 350ml", "Guarana 350ml", "Turmeric 125ml", "Honey 125ml", "Guarana 125ml"];
+const PRODUCTS_OF_INTEREST = ["Turmeric 350ml", "Honey 350ml", "Guarana 350ml", "Turmeric 130ml", "Honey 130ml", "Guarana 130ml"];
 
 export function ContactForm({ defaultSubject = "general", title }: { defaultSubject?: string; title?: string }) {
   const [f, setF] = useState({ name: "", email: "", phone: "", subject: defaultSubject, message: "", website: "", business: "", location: "", volume: "", products: "" });
@@ -46,7 +46,7 @@ export function ContactForm({ defaultSubject = "general", title }: { defaultSubj
           <div className="col-md-6"><Input label="Business name" value={f.business} onChange={set("business")} /></div>
           <div className="col-md-6"><Input label="Location" value={f.location} onChange={set("location")} /></div>
           <div className="col-md-6"><Input label="Expected monthly volume (packs)" inputMode="numeric" value={f.volume} onChange={set("volume")} /></div>
-          <div className="col-md-6"><Input label="Products of interest" placeholder="e.g. Turmeric 350ml, Honey 125ml" value={f.products} onChange={set("products")} /></div></>}
+          <div className="col-md-6"><Input label="Products of interest" placeholder="e.g. Turmeric 350ml, Honey 130ml" value={f.products} onChange={set("products")} /></div></>}
         <div className="col-12"><Textarea label="Message" required minLength={5} value={f.message} onChange={set("message")} /></div>
         <input type="text" name="website" value={f.website} onChange={set("website")} tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", height: 0, width: 0, opacity: 0 }} />
       </div>
