@@ -78,6 +78,7 @@ export default function AppRoutes() {
           <Route path="newsletter" element={<Newsletter />} />
           <Route path="find-a-store" element={<StoreLocator />} />
           <Route element={<RequirePartner />}><Route path="partner" element={<Partner />} /></Route>
+          <Route path="bars-mixers" element={<Navigate to="/cafes-mixers" replace />} />
           <Route path=":slug" element={<CmsPage />} />
           <Route path="*" element={<NotFound />} />
         </Route>

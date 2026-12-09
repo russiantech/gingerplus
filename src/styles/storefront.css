@@ -139,3 +139,11 @@
 .text-center .feature-photo { margin-left: auto; margin-right: auto; }
 .float-thumb { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; background: var(--sr-gold-100); display: inline-flex; align-items: flex-end; justify-content: center; overflow: hidden; }
 .float-thumb img { height: 120%; width: auto; object-fit: contain; margin-bottom: -4px; }
+
+/* ── PWA install card ───────────────────────────── */
+.install-card { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 1080; width: min(94vw, 440px);
+  display: flex; align-items: center; gap: .75rem; padding: .7rem .85rem; background: var(--sr-surface, #fff); border-radius: 18px;
+  box-shadow: 0 10px 34px rgba(58, 47, 34, .18); border: 1px solid rgba(127, 78, 26, .12); animation: install-in .35s ease; }
+.install-card img { border-radius: 12px; flex: none; }
+@keyframes install-in { from { opacity: 0; transform: translate(-50%, 12px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@media (display-mode: standalone) { .install-card { display: none; } body { overscroll-behavior-y: none; } }
