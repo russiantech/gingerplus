@@ -9,13 +9,13 @@ import { useAsync, useDocumentTitle } from "@/hooks";
 import { publicService } from "@/services/public";
 import "@/styles/storefront.css";
 
-const GROUPS = [["", "All"], ["cocktail", "Cocktails"], ["warm_drink", "Warm Drinks"], ["shot", "Shots"], ["mocktail", "Mocktails"]];
+const GROUPS = [["", "All"], ["cocoa", "Cocoa & Lattes"], ["warm_drink", "Warm Drinks"], ["shot", "Shots"], ["mocktail", "Iced & Fizzy"]];
 
 export default function RecipesPage() {
-  useDocumentTitle("Recipes & Cocktails"); const [cat, setCat] = useState("");
+  useDocumentTitle("Recipes & Drinks"); const [cat, setCat] = useState("");
   const { data, loading, error, reload } = useAsync(() => publicService.recipes(cat || undefined), [cat]);
   return (<>
-    <PageHero title="Recipes & Cocktails" subtitle="From bold cocktails to soothing warm tonics — discover how to enjoy Southern Rose Ginger Plus." eyebrow="Recipes" />
+    <PageHero title="Recipes & Drinks" subtitle="From creamy lattes and cocoa to soothing warm tonics — discover how to enjoy Southern Rose Ginger Plus." eyebrow="Recipes" />
     <div className="container section-sm">
       <div className="d-flex flex-wrap gap-2 mb-4">{GROUPS.map(([v, l]) => <button key={v} className={`btn btn-sm recipe-chip ${cat === v ? "btn-primary" : "btn-outline-secondary"}`} onClick={() => setCat(v)}>{l}</button>)}</div>
       {error && <ErrorState message={error} onRetry={reload} />}

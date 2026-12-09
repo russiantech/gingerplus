@@ -23,7 +23,3 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
-
-# 
-*.zip
-dist/

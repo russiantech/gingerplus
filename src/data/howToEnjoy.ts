@@ -14,7 +14,7 @@ export const SECTIONS: Section[] = [
   ] },
   { n: "03", title: "Over ice", items: [
     { name: "Ginger on the Rocks", steps: [`Pour ${SMALL} or 350ml over a glass of ice.`, "Add a sprig of mint or a thin slice of fresh ginger."] },
-    { name: "Ginger Fizz", tag: "Mocktail", steps: [`${SMALL} drink + 100ml sparkling water.`, "Serve over ice.", "Optional: a squeeze of lime."] },
+    { name: "Ginger Fizz", tag: "Iced & fizzy", steps: [`${SMALL} drink + 100ml sparkling water.`, "Serve over ice.", "Optional: a squeeze of lime."] },
   ] },
   { n: "04", title: "In the kitchen", items: [
     { name: "Marinade or Glaze", steps: ["Use as a base for chicken, fish or tofu marinades.", "Reduce gently with soy sauce and garlic for a glaze."] },
@@ -30,7 +30,7 @@ export const SECTIONS: Section[] = [
     items: [
     { name: "Warm Cocoa-Ginger Soother", steps: [`Pour ${SMALL} into a mug.`, "Add 1 teaspoon cocoa powder.", "Warm gently and whisk until dissolved.", "Optional: a splash of milk."] },
     { name: "Iced Cocoa-Ginger Shot", steps: [`Pour ${SMALL} chilled drink into a glass.`, "Add ½ teaspoon cocoa powder.", "Stir or shake vigorously until dissolved.", "Serve as a quick shot."] },
-    { name: "Cocoa-Ginger Fizz", tag: "Mocktail", steps: [`Stir ½ teaspoon cocoa powder into ${SMALL} drink until dissolved.`, "Top with 100ml sparkling water.", "Add ice."] },
+    { name: "Cocoa-Ginger Fizz", tag: "Iced & fizzy", steps: [`Stir ½ teaspoon cocoa powder into ${SMALL} drink until dissolved.`, "Top with 100ml sparkling water.", "Add ice."] },
     { name: "Cocoa-Ginger Latte", steps: [`Warm ${SMALL} with 100ml milk.`, "Whisk in 1 teaspoon cocoa powder.", "Froth if possible."] },
   ] },
 ];

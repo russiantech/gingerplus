@@ -37,7 +37,7 @@ export default function ShopPage() {
         </div>
         {!loading && !rows.length && !error && <div className="text-center py-5 text-muted">No products match your filters.</div>}
         <div className="cta-band mt-5 d-md-flex align-items-center justify-content-between gap-3">
-          <div><h4 className="display-font fw-bold mb-1">Buying for your bar, store, or event?</h4><p className="mb-0">Wholesale pricing on 350ml packs of 24 and 130ml packs of 20.</p></div>
+          <div><h4 className="display-font fw-bold mb-1">Buying for your café, store, or event?</h4><p className="mb-0">Wholesale pricing on 350ml packs of 24 and 130ml packs of 20.</p></div>
           <Link to="/wholesale" className="btn btn-dark btn-lg btn-pill px-4 mt-3 mt-md-0">Request Wholesale Price List</Link></div>
       </div>
     </>

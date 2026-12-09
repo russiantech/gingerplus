@@ -18,7 +18,7 @@ const WHY = [
   ["/images/icons/pair.webp", "No Artificial Colours", "Colour comes from turmeric, Dark Forest Honey, and guarana."],
   ["/images/icons/trio.webp", "Three Benefits, One Brand", "Wellness. Soothing. Energy."],
   ["/images/icons/sizes.webp", "Two Sizes", "350ml and 130ml."],
-  ["/images/icons/hand.webp", "Trusted by Bars & Beer Lovers", "A favourite mixer for cocktails."],
+  ["/images/icons/hand.webp", "Trusted by Cafés & Wellness Lovers", "A favourite for lattes, cocoa and iced fizz."],
 ];
 
 export default function HomePage() {
@@ -48,7 +48,7 @@ export default function HomePage() {
       <section className="section bg-cream"><div className="container">
         <div className="text-center mb-5"><div className="section-eyebrow">Bold Ginger. Perfect Plus.</div><h2 className="section-title display-font">Now in Two Sizes</h2></div>
         <div className="row g-4 justify-content-center">
-          <div className="col-md-5"><div className="size-card text-center"><img src="/images/products/honey.webp" height={190} alt="" className="mb-3" /><div className="stat-pill">350ml</div><p className="fw-semibold mb-1">Packed 24</p><p className="text-muted mb-3">Perfect for sharing, retail, and bars.</p><Link to="/shop" className="btn btn-primary btn-pill px-4">Shop 350ml</Link></div></div>
+          <div className="col-md-5"><div className="size-card text-center"><img src="/images/products/honey.webp" height={190} alt="" className="mb-3" /><div className="stat-pill">350ml</div><p className="fw-semibold mb-1">Packed 24</p><p className="text-muted mb-3">Perfect for sharing, retail, and cafés.</p><Link to="/shop" className="btn btn-primary btn-pill px-4">Shop 350ml</Link></div></div>
           <div className="col-md-5"><div className="size-card text-center"><img src="/images/products/honey.webp" height={130} alt="" className="mb-3" /><div className="stat-pill">130ml</div><p className="fw-semibold mb-1">Packed 20</p><p className="text-muted mb-3">Perfect for shots, events, and on-the-go.</p><Link to="/shop" className="btn btn-primary btn-pill px-4">Shop 130ml</Link></div></div>
         </div>
       </div></section>
@@ -59,7 +59,7 @@ export default function HomePage() {
       </div></section>
 
       <section className="container"><div className="cta-band d-md-flex align-items-center justify-content-between gap-4">
-        <div><h3 className="display-font fw-bold">Buying for your bar, store, or event?</h3><p className="mb-0">We supply 350ml packs of 24 and 130ml packs of 20 at wholesale prices.</p></div>
+        <div><h3 className="display-font fw-bold">Buying for your café, store, or event?</h3><p className="mb-0">We supply 350ml packs of 24 and 130ml packs of 20 at wholesale prices.</p></div>
         <Link to="/wholesale" className="btn btn-dark btn-lg btn-pill px-4 mt-3 mt-md-0 flex-shrink-0">Request Wholesale Price List</Link></div></section>
 
       <section className="section"><div className="container">

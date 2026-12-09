@@ -4113,7 +4113,7 @@ export interface components {
          * RecipeCategory
          * @enum {string}
          */
-        RecipeCategory: "cocktail" | "warm_drink" | "shot" | "mocktail";
+        RecipeCategory: "cocoa" | "warm_drink" | "shot" | "mocktail";
         /** RecipeIn */
         RecipeIn: {
             /** Title */
@@ -4181,7 +4181,7 @@ export interface components {
             email: string;
             /** Title */
             title: string;
-            /** @default cocktail */
+            /** @default cocoa */
             category: components["schemas"]["RecipeCategory"];
             /** Ingredients */
             ingredients: string[];

@@ -25,7 +25,7 @@ const MORE = [
   { to: "/how-to-enjoy", label: "How to Enjoy", icon: "ri-cup-line", tint: "#fbe3ea", ink: "#b03a60" },
   { to: "/our-ingredients", label: "Ingredients", icon: "ri-plant-line", tint: "#e3f0d8", ink: "#4a7a2c" },
   { to: "/health-benefits", label: "Health Benefits", icon: "ri-heart-pulse-line", tint: "#fbe3ea", ink: "#b03a60" },
-  { to: "/bars-mixers", label: "Bars & Mixers", icon: "ri-goblet-line", tint: "#fdf0cf", ink: "#9a6a0a" },
+  { to: "/bars-mixers", label: "Cafés & Mixers", icon: "ri-cup-line", tint: "#fdf0cf", ink: "#9a6a0a" },
   { to: "/events-gifting", label: "Events & Gifting", icon: "ri-gift-2-line", tint: "#fde4d0", ink: "#b0561a" },
   { to: "/become-a-distributor", label: "Distributor", icon: "ri-hand-coin-line", tint: "#e6ecfb", ink: "#3b5bb5" },
   { to: "/find-a-store", label: "Find a Store", icon: "ri-map-pin-2-line", tint: "#dff3f1", ink: "#1f8a80" },

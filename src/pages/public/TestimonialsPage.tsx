@@ -9,7 +9,7 @@ export default function TestimonialsPage() {
   useDocumentTitle("Testimonials");
   const { data, loading, error, reload } = useAsync(() => publicService.testimonials(), []);
   return (<>
-    <PageHero title="What Our Customers Say" subtitle="Real reviews from real customers — bars, retailers, and individuals across Nigeria." eyebrow="Testimonials" />
+    <PageHero title="What Our Customers Say" subtitle="Real reviews from real customers — cafés, retailers, and individuals across Nigeria." eyebrow="Testimonials" />
     <div className="container section-sm">
       {error && <ErrorState message={error} onRetry={reload} />}
       <div className="row g-4">{loading ? [0, 1, 2].map((i) => <div key={i} className="col-md-4"><Skeleton h={170} /></div>) : data?.map((t) => (

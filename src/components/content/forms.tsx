@@ -130,7 +130,7 @@ export function ReviewForm() {
   return (
     <form onSubmit={(e) => { e.preventDefault(); run(() => publicService.submitReview({ ...f, author_role: f.author_role || undefined })); }}>
       <div className="row g-3"><div className="col-md-6"><Input label="Your name" required value={f.author_name} onChange={(e) => setF({ ...f, author_name: e.target.value })} /></div>
-        <div className="col-md-6"><Input label="Who are you?" placeholder="e.g. Bar owner — Lagos" value={f.author_role} onChange={(e) => setF({ ...f, author_role: e.target.value })} /></div>
+        <div className="col-md-6"><Input label="Who are you?" placeholder="e.g. Café owner — Lagos" value={f.author_role} onChange={(e) => setF({ ...f, author_role: e.target.value })} /></div>
         <div className="col-12"><label className="form-label fw-medium fs-sm">Rating</label><div className="fs-3">{[1, 2, 3, 4, 5].map((n) => <button type="button" key={n} className="btn btn-link p-0 me-1 text-gold" onClick={() => setF({ ...f, rating: n })} aria-label={`${n} stars`}><i className={n <= f.rating ? "ri-star-fill" : "ri-star-line"} /></button>)}</div></div>
         <div className="col-12"><Textarea label="Your experience" required minLength={10} value={f.quote} onChange={(e) => setF({ ...f, quote: e.target.value })} /></div></div>
       <Err m={error} /><SubmitBtn busy={busy}>Submit a Review</SubmitBtn>
@@ -139,8 +139,8 @@ export function ReviewForm() {
 }
 
 export function RecipeSubmitForm() {
-  const [f, setF] = useState({ submitted_by: "", email: "", title: "", category: "cocktail", ingredients: "", steps: "" });
-  const { busy, done, error, run, reset } = useSubmit(() => setF({ submitted_by: "", email: "", title: "", category: "cocktail", ingredients: "", steps: "" }));
+  const [f, setF] = useState({ submitted_by: "", email: "", title: "", category: "cocoa", ingredients: "", steps: "" });
+  const { busy, done, error, run, reset } = useSubmit(() => setF({ submitted_by: "", email: "", title: "", category: "cocoa", ingredients: "", steps: "" }));
   const lines = (s: string) => s.split("\n").map((x) => x.trim()).filter(Boolean);
   const set = (k: string) => (e: { target: { value: string } }) => setF((s) => ({ ...s, [k]: e.target.value }));
   if (done) return <Success text={done} onReset={reset} />;
@@ -149,7 +149,7 @@ export function RecipeSubmitForm() {
       <div className="row g-3"><div className="col-md-6"><Input label="Your name" required value={f.submitted_by} onChange={set("submitted_by")} /></div>
         <div className="col-md-6"><Input label="Email" type="email" required value={f.email} onChange={set("email")} /></div>
         <div className="col-md-8"><Input label="Recipe name" required minLength={3} value={f.title} onChange={set("title")} /></div>
-        <div className="col-md-4"><Select label="Type" value={f.category} onChange={set("category")}><option value="cocktail">Cocktail</option><option value="warm_drink">Warm drink</option><option value="shot">Shot</option><option value="mocktail">Mocktail</option></Select></div>
+        <div className="col-md-4"><Select label="Type" value={f.category} onChange={set("category")}><option value="cocoa">Cocoa &amp; latte</option><option value="warm_drink">Warm drink</option><option value="shot">Shot</option><option value="mocktail">Iced &amp; fizzy</option></Select></div>
         <div className="col-md-6"><Textarea label="Ingredients (one per line)" required value={f.ingredients} onChange={set("ingredients")} /></div>
         <div className="col-md-6"><Textarea label="Steps (one per line)" required value={f.steps} onChange={set("steps")} /></div></div>
       <Err m={error} /><SubmitBtn busy={busy}>Submit Recipe</SubmitBtn>
